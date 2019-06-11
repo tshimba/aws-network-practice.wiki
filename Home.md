@@ -3,7 +3,7 @@
 AWSネットワーク実践入門〜OpenShiftの環境構築を通して学ぶAWSのネットワーク〜
 
 ## コンセプト
-OKD(OpenShiftのコミュニティー版）の環境構築を進めながらAWSの各ネットワーク関連の理解を深める。
+OKD(OpenShiftのコミュニティー版）の環境構築を進めながらAWSネットワーク関連の理解を深める。
 
 > Red Hat OpenShift is an open source container application platform based on the Kubernetes container orchestrator for enterprise application development and deployment.
 
@@ -35,4 +35,40 @@ AWSのClient VPNを使用して Workspace VM へ接続し、Workspace上で各VM
 
 # 目次
 
+## AWSのネットワーク
+
+- AWSとは
+- リージョンとAZ
+- VPCの概要説明
+- サブネットの概要説明
+- ネットワークACLの概要説明
+- セキュリティーグループの概要説明
+- Route53 の概要説明
+
+## 環境構築
+
+### 構築する内容について
+
+- VPCとサブネット、EC2の配置などの構成図
+- 構築するアプリケーション（OpenShift）について
+
+#### OpenShiftとは
+
+#### Ansibleとは
+
+### STEP1：VPCの作成〜EC2の作成
+
+#### Client VPNの設定
+
+EC2へSSH接続まで
+
+### STEP2 Route53
+
+Route53に設定したレコード名で名前解決して、Workspace VMからその他各VMへSSH接続するところまで
+
+
+## OpenShiftサンプルアプリケーション構築
+
+## 付録（できれば）
+### 上記構築環境Terraformコード用意
 
