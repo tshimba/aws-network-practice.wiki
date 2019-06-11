@@ -44,6 +44,7 @@ AWSのClient VPNを使用して Workspace VM へ接続し、Workspace上で各VM
 - ネットワークACLの概要説明
 - セキュリティーグループの概要説明
 - Route53 の概要説明
+- AWSのVPN関連サービス
 
 ## 環境構築
 
