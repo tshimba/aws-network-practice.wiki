@@ -62,13 +62,19 @@ AWSのClient VPNを使用して Workspace VM へ接続し、Workspace上で各VM
 
 EC2へSSH接続まで
 
-### STEP2 Route53
+### STEP2 Route53（AWSのDNSサービス）
 
 Route53に設定したレコード名で名前解決して、Workspace VMからその他各VMへSSH接続するところまで
 
+### STEP3 OpenShiftのインストール
 
-## OpenShiftサンプルアプリケーション構築
+Ansibleのインストールなどなど。必要なスクリプトはGitHub上に用意。
+
+GitHubと通信ができないので、スクリプトをダウンロードしてS3へアップする。VPCにS3とプライベートに通信するためのVPCエンドポイントを作成して、Workspace VMからスクリプトを取得する。
+
+### OpenShiftサンプルアプリケーション構築
+
+せっかくなのでなにかアプリを立ててみる。curlで動作確認程度。
 
 ## 付録（できれば）
-### 上記構築環境Terraformコード用意
-
+### STEP2までの環境構築用Terraformコード用意
