@@ -30,6 +30,8 @@ AWSのClient VPNを使用して Workspace VM へ接続し、Workspace上で各VM
 - Route53
 - ネットワークACL
 - セキュリティーグループ
+- Client VPN
+- VPCエンドポイント
 
 など
 
