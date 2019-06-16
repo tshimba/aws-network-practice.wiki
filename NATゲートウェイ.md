@@ -1,5 +1,7 @@
 アウトバウンドのインターネットへのアクセスは許可する。
 
+パブリックサブネットを１つ作る。そこにNATゲートウェイをつける
+
 yumやAWSのAPIコール時に以下のURLを見ている。
 
 - https://rhui2-cds01.ap-northeast-1.aws.ce.redhat.com
