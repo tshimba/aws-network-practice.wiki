@@ -1,3 +1,1 @@
-Linux
-
-sudo yum install dig
+sudo yum install bind-utils
