@@ -8,3 +8,4 @@ VPN使用時もインターネットを使える状態にしておく
 https://dev.classmethod.jp/cloud/aws/internet-access-with-client-vpn/
 
 ### Amazon DNS
+https://dev.classmethod.jp/cloud/aws/aws-client-vpn-with-custom-dns/
