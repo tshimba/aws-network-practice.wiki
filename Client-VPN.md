@@ -6,3 +6,5 @@ AZによってClient VPNに対応していないAZがあるため注意。シド
 VPN使用時もインターネットを使える状態にしておく
 
 https://dev.classmethod.jp/cloud/aws/internet-access-with-client-vpn/
+
+### Amazon DNS
