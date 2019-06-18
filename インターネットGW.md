@@ -17,3 +17,6 @@ https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/UserGuide/using-instance-address
 
 VPC の IP アドレス指定
 https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/vpc-ip-addressing.html#vpc-public-ip
+
+【図解/AWS】インターネットGWとNAT-GWの違い〜各メリット、パブリックサブネットとは〜
+https://milestone-of-se.nesuke.com/sv-advanced/aws/internet-nat-gateway/
