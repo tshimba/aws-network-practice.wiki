@@ -20,3 +20,7 @@ https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/vpc-ip-addressing.html#vp
 
 【図解/AWS】インターネットGWとNAT-GWの違い〜各メリット、パブリックサブネットとは〜
 https://milestone-of-se.nesuke.com/sv-advanced/aws/internet-nat-gateway/
+
+
+NAT，NAPTのアドレス変換方式
+https://www.alaxala.com/jp/techinfo/archive/manual/AX2000R/HTML/KAISETSU/0174.HTM
