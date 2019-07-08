@@ -14,4 +14,4 @@ firewall-cmd --reload
 * アクション→ネットワーキング→送信元/送信先の変更チェック
 * 「ソース/宛先チェックの無効化」で「はい、無効化する」を選択
 
-
+https://qiita.com/gurere/items/3584df990c98965e785b
