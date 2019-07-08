@@ -1,3 +1,4 @@
+```
 sudo yum install -y firewalld
 sudo systemctl enable firewalld
 sudo systemctl start firewalld
@@ -7,6 +8,7 @@ sudo -i
 firewall-cmd --zone=external --change-interface=eth0
 firewall-cmd --zone=external --add-masquerade --permanent
 firewall-cmd --reload
+```
 
 インスタンスを選択
 アクション→ネットワーキング→送信元/送信先の変更チェック
