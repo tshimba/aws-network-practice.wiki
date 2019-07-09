@@ -1,1 +1,0 @@
-https://www.slideshare.net/KamedaHarunobu/aws-nightschool20180618
